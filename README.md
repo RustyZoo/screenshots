@@ -10,10 +10,10 @@ RustyZoo from the game's own data or, in `original/`, by the original game.
 ## Latest
 
 <!-- latest -->
+<a href="m9/2026-12-20-pr1996-settings-entry.png"><img src="m9/2026-12-20-pr1996-settings-entry.png" width="320" alt="2026-12-20-pr1996-settings-entry.png"></a>
 <a href="m9/2026-12-13-pr1852-recovery-panel.png"><img src="m9/2026-12-13-pr1852-recovery-panel.png" width="320" alt="2026-12-13-pr1852-recovery-panel.png"></a>
 <a href="m9/2026-12-06-pr1764-view-in-map.png"><img src="m9/2026-12-06-pr1764-view-in-map.png" width="320" alt="2026-12-06-pr1764-view-in-map.png"></a>
 <a href="m9/2026-12-06-pr1763-options-scale.png"><img src="m9/2026-12-06-pr1763-options-scale.png" width="320" alt="2026-12-06-pr1763-options-scale.png"></a>
 <a href="m7/2026-11-13-pr1637-seated-guests.png"><img src="m7/2026-11-13-pr1637-seated-guests.png" width="320" alt="2026-11-13-pr1637-seated-guests.png"></a>
 <a href="m7/2026-11-13-pr1629-hinted-text.png"><img src="m7/2026-11-13-pr1629-hinted-text.png" width="320" alt="2026-11-13-pr1629-hinted-text.png"></a>
-<a href="m7/2026-11-11-pr1568-main-bar-minimap.png"><img src="m7/2026-11-11-pr1568-main-bar-minimap.png" width="320" alt="2026-11-11-pr1568-main-bar-minimap.png"></a>
 <!-- /latest -->
